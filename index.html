@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>p5.js + MediaPipe 手勢互動遊戲</title>
+  <!-- 引入 p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.js"></script>
+  
+  <!-- 引入 MediaPipe Hands -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- 建立一個隱藏的 video 標籤供 MediaPipe 讀取，我們在 p5.js 裡再把它畫出來 -->
+  <video id="webcam" style="display:none;" autoplay playsinline></video>
+  
+  <script src="sketch.js"></script>
+</body>
+</html>
